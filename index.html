@@ -219,12 +219,28 @@
                 border-color: var(--ink);
             }
 
+            .location.privacy {
+                margin-top: 0.5rem;
+            }
+
+            .privacy a {
+                color: var(--gray);
+                text-decoration: none;
+                border-bottom: 1px solid var(--rule);
+            }
+
             .location {
                 font-size: 0.95rem;
                 color: var(--gray);
                 margin-top: 1.5rem;
             }
         </style>
+        <!-- Privacy-friendly analytics by Plausible -->
+        <script async src="https://plausible.io/js/pa-3O9mdWlRnCvbQNLUdEe5w.js"></script>
+        <script>
+          window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+          plausible.init()
+        </script>
     </head>
     <body>
         <div class="card">
@@ -301,6 +317,8 @@
             </p>
 
             <p class="location">Boston</p>
+
+            <p class="location privacy"><a href="/privacy/">privacy</a></p>
         </div>
 
         <script>

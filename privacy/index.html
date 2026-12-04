@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Privacy · Michael Stinnett</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+            rel="stylesheet"
+        />
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            :root {
+                --ink: #1a1a1a;
+                --gray: #3a3a3a;
+                --rule: #b0aaa0;
+            }
+
+            body {
+                font-family: "EB Garamond", Georgia, serif;
+                background-color: #f5f5f5;
+                color: var(--ink);
+                padding: 4rem 2rem;
+                line-height: 1.55;
+                display: flex;
+                justify-content: center;
+            }
+
+            .card {
+                max-width: 560px;
+                width: 100%;
+            }
+
+            .back {
+                font-size: 1rem;
+                margin-bottom: 2rem;
+            }
+
+            h1 {
+                font-size: 2.25rem;
+                font-weight: 500;
+                letter-spacing: -0.01em;
+                margin-bottom: 0.25rem;
+            }
+
+            .updated {
+                font-style: italic;
+                color: var(--gray);
+            }
+
+            h2 {
+                font-size: 1.35rem;
+                font-weight: 500;
+                margin: 2rem 0 0.5rem;
+            }
+
+            p,
+            li {
+                font-size: 1.1rem;
+            }
+
+            p + p {
+                margin-top: 0.75rem;
+            }
+
+            ul {
+                margin: 0.75rem 0 0 1.25rem;
+            }
+
+            li + li {
+                margin-top: 0.4rem;
+            }
+
+            a {
+                color: var(--ink);
+                text-decoration: none;
+                border-bottom: 1px solid var(--rule);
+                transition: border-color 0.2s ease;
+            }
+
+            a:hover {
+                border-color: var(--ink);
+            }
+
+            hr {
+                border: none;
+                border-top: 1px solid var(--rule);
+                margin: 2rem 0;
+            }
+        </style>
+        <!-- Privacy-friendly analytics by Plausible -->
+        <script async src="https://plausible.io/js/pa-3O9mdWlRnCvbQNLUdEe5w.js"></script>
+        <script>
+          window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+          plausible.init()
+        </script>
+    </head>
+    <body>
+        <div class="card">
+            <p class="back"><a href="/">← Michael Stinnett</a></p>
+
+            <h1>Privacy</h1>
+            <p class="updated">Last updated 4 December 2026</p>
+
+            <h2>Visit counts</h2>
+            <p>
+                Every page on this site uses
+                <a href="https://plausible.io">Plausible Analytics</a> to count
+                visits. Plausible doesn't set cookies and doesn't store your IP
+                address.
+            </p>
+            <p>
+                For each page view, Plausible records the page, the site that
+                linked you here, your browser, operating system and device type,
+                and your country. It works out the country from your IP address
+                and then discards the address. To count unique visitors within a
+                day, it combines your IP address and browser into a scrambled
+                code using a value it deletes every 24 hours, so a visit today
+                can't be matched to a visit tomorrow. Plausible stores the data
+                in the EU. I see totals, such as how many people opened a page
+                this week, and nothing about any one person.
+            </p>
+            <p>
+                Plausible doesn't record the part of an address after a
+                <code>#</code>, so a Per Diem share link, which keeps your schedule
+                there, isn't sent. If your browser or an ad blocker blocks
+                Plausible, every page works the same. Plausible's
+                <a href="https://plausible.io/data-policy">data policy</a> has
+                the details.
+            </p>
+
+            <h2>Other services the pages load from</h2>
+            <ul>
+                <li>
+                    The site is hosted on GitHub Pages. GitHub keeps server logs,
+                    which include your IP address.
+                </li>
+                <li>
+                    The home page, the Security Review page, this page and The
+                    Adversarial LLM Duel load their fonts from Google Fonts, so
+                    Google receives your IP address when the fonts load.
+                </li>
+                <li>
+                    The Planner and Per Diem load their code from cdnjs, run by
+                    Cloudflare, which receives your IP address the same way.
+                </li>
+            </ul>
+
+            <h2>Tools that keep your work in your browser</h2>
+            <p>
+                The Planner, Per Diem and Sparkle Dots save your work in your
+                browser's storage on your own device. None of it is sent to me.
+                Clearing your browser's site data deletes it.
+            </p>
+            <p>
+                Sparkle Dots can use an OpenAI API key you enter. The key stays
+                in your browser, and your requests (your prompts, and your voice
+                when you use the microphone) go from your browser straight to
+                OpenAI under your own account, covered by OpenAI's terms.
+            </p>
+            <p>
+                Per Diem's shared storage sends your schedule only to a server
+                address you type in yourself.
+            </p>
+
+            <hr />
+
+            <p>
+                Questions about any of this:
+                <a href="#" id="email-link">michael.j.stinnett@gmail.com</a>
+            </p>
+        </div>
+
+        <script>
+            document
+                .getElementById("email-link")
+                .addEventListener("click", function (e) {
+                    e.preventDefault();
+                    window.location.href =
+                        "mailto:" + "michael.j.stinnett" + "@" + "gmail.com";
+                });
+        </script>
+    </body>
+</html>
