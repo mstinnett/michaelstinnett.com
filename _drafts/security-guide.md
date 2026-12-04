@@ -9,6 +9,17 @@ Status, 3 December 2026:
 - Sessions 2 to 6: not written.
 - "If you've just been hacked": order agreed, wording not yet revised to the voice guide.
 
+The test for every session: at each point where an app asks the reader to decide something, the guide has already said what the thing is and what to enter. Other guides stop at "use a password manager" and assume the reader knows how.
+
+Decision points to cover:
+
+- "Choose an account password" (session 1, step 2: covered)
+- "Save your Emergency Kit" (session 1, step 4: covered)
+- "Save this password?" from Apple and 1Password at once (session 1, step 5: covered)
+- "Private or Shared vault?" (session 1, step 3: one line so far, needs more)
+- "Set up two-factor: text message, app or passkey?" (session 3: not written)
+- "Add a recovery contact" on the iPhone (session 4: not written)
+
 To check on a real device before publishing:
 
 - The vault names (Private and Shared) and where the 1Password app shows the Secret Key.
@@ -40,6 +51,14 @@ The whole guide takes about five hours, including questions and detours.
 About ninety minutes. Have your phone, your computer, a printer and a pen. Keep a sheet of paper beside you for questions and for accounts you come across.
 
 Two things interrupted this session for the families I helped: a printer that wouldn't print, and a computer too old to update. If your printer doesn't work, step 4 explains how to copy the Emergency Kit by hand. If your computer no longer receives updates from Apple or Microsoft, do this session on your phone or tablet. Replacing the computer is a separate decision.
+
+### What a password manager is
+
+A password manager is an app that stores a separate password for each of your accounts and types the right one for you. Here is what using one looks like. You open your bank's website on your phone. 1Password shows your bank login above the keyboard. You tap the login and confirm with your face or fingerprint. 1Password types your user name and password into the page.
+
+You don't choose those passwords and you don't need to read them. When you create a new account somewhere, 1Password makes up a long random password and saves it. The same logins appear on your phone and your computer, because 1Password copies them between your devices.
+
+There is one password you do choose and type yourself. 1Password calls it your account password, and it unlocks the app. Step 2 explains how to pick one.
 
 ### 1. Why 1Password
 
