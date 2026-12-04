@@ -81,7 +81,7 @@ A guide is the long "brain download" written down for a stranger. The reader kno
 - **Report what people I've helped chose, and why.** "Both families I've helped keep theirs with their wills and passports." This is where my standing comes from. It rests on two households, so use it once or twice on a page.
 - **Sort every recommendation into "must" or "choose".**
   - **Must.** Where the wrong choice loses data or money, give a flat instruction. "Delete the PDF." "Never read a code to someone who called you."
-  - **Choose.** Where the reader has a real choice, give the range and name what varies across it. "Keep the second copy with a family member or with the lawyer who holds your will. What changes is how quickly you can get it back." An open "consider" with no options leaves the reader where they started.
+  - **Choose.** Where the reader has a real choice, give the range and name what varies across it. "Keep the second copy with a family member or with the lawyer who keeps your will. What changes is how quickly you can get it back." An open "consider" with no options leaves the reader where they started.
 - **Put a condition about the reader's situation first.** "If you have two banks and one uses text-message codes, keep most of your money at the other one." Don't write "I'd" after a condition about the reader's own situation.
 - **Hedges mark opinion and the limits of what I know.** They don't soften an instruction.
 - **Use direct verbs for emergency steps.** Someone who has just been hacked needs an order to follow.

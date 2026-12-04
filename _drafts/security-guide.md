@@ -101,7 +101,7 @@ Do not print the Emergency Kit at a library or a copy shop, because a copy of th
 
 Keep the page with your will and your passport. If a cleaner or a home health aide is in your house every week, consider a locked box or a small fireproof safe for the page and your other papers. That person is often alone in the room where you keep documents, and a lock means neither of you has to wonder. Give the combination to one family member, who will need it if you can't open the safe yourself.
 
-Make a second copy and seal it in an envelope. Give the envelope to a family member or to the lawyer who holds your will. What changes is how quickly you can get it back. Whoever opens the envelope can sign in to every account you have, so choose the person you would trust with your affairs. Ask a lawyer to keep the envelope in the paper file and not to scan the page.
+Make a second copy and seal it in an envelope. Give the envelope to a family member or to the lawyer who keeps your will. What changes is how quickly you can get it back. Whoever opens the envelope can sign in to every account you have, so choose the person you would trust with your affairs. Ask a lawyer to keep the envelope in the paper file and not to scan the page.
 
 If you change your account password later, write the new password on both copies.
 
