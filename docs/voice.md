@@ -78,14 +78,36 @@ A guide is the long "brain download" written down for a stranger. The reader kno
 - **Open with where I'm coming from and what I'm not.** "I'm an architect, and security is outside my profession." Then say what the page is based on (what I did, and for whom) and that an expert would tell them more.
 - **For each topic, cover the terms, the risk, what to do and the trade.** Write these as prose. Don't label them.
 - **Put the trade-offs in the text, next to the choice they belong to.** A recommendation without its cost doesn't tell the reader what to do.
-- **Report what people I've helped chose, and why.** "Both families I've helped keep theirs with their wills and passports." This is where my standing comes from.
-- **Condition first, then "consider".** "If you have two banks and one uses text-message codes, consider keeping most of your money at the other one." Don't write "I'd" after a condition about the reader's own situation.
+- **Report what people I've helped chose, and why.** "Both families I've helped keep theirs with their wills and passports." This is where my standing comes from. It rests on two households, so use it once or twice on a page.
+- **Sort every recommendation into "must" or "choose".**
+  - **Must.** Where the wrong choice loses data or money, give a flat instruction. "Delete the PDF." "Never read a code to someone who called you."
+  - **Choose.** Where the reader has a real choice, give the range and name what varies across it. "Keep the second copy with a family member or with the lawyer who holds your will. What changes is how quickly you can get it back." An open "consider" with no options leaves the reader where they started.
+- **Put a condition about the reader's situation first.** "If you have two banks and one uses text-message codes, keep most of your money at the other one." Don't write "I'd" after a condition about the reader's own situation.
+- **Hedges mark opinion and the limits of what I know.** They don't soften an instruction.
 - **Use direct verbs for emergency steps.** Someone who has just been hacked needs an order to follow.
+- **State a safety-critical reason outright.** Rule 10 below lets reasoning show through word choice. An anxious reader can miss that, so where the reason protects their money or their data, say it in plain words as well.
 - **Headings and numbered steps appear only where the reader has to act.** Explanation stays in paragraphs.
 - **Every sentence either tells the reader what to do or gives a reason that would change what they do.**
 - **Answer a concern in its own terms.** If the worry is who can read a page, don't answer with what a safe costs.
 - **Each section stands alone.** A reader may arrive at one section from a link someone texted them.
 - **Use the words on the reader's screen.** Say "account password", "Secret Key" and "Emergency Kit" as 1Password spells them. Pick one term for each idea and keep it.
+
+### Shape
+
+The work a guide describes is a slog. The security guide takes about five hours, and that is the reason a reader might want help with it. Say so near the top.
+
+- **Write for several sittings.** The reader reads a part, stops to do the actions, and comes back, sometimes days later.
+- **Make the hierarchy deep enough to start and stop.** Sessions contain sections, and sections contain steps. A reader should always be able to tell where they are.
+- **Open each session with how long it takes and what to have on hand** (the phone, the laptop, a printer).
+- **End each session at a point where nothing is half done,** and say that it's a good place to stop.
+
+### Writing steps
+
+- One action per step.
+- Name buttons and menus exactly as they appear on the screen.
+- Say what the reader should see after the step, so they know it worked.
+- Name the device the step is for.
+- Put a date on any menu path ("as of December 2026"), because companies move their settings.
 
 ## Long-form
 
@@ -176,6 +198,8 @@ Before settling a sentence, read it as the person in its condition, and choose t
 - But: "If a cleaner or a home health aide is in your house every week, consider a locked box or a small fireproof safe for the page and your other papers. That person is often alone in the room where you keep documents, and a lock means neither of you has to wonder. Give the combination to one family member, who will need it if you can't open the safe yourself."
 
 The reader with a home health aide depends on that person and probably likes them. The second version doesn't treat the aide as a suspect, and "if you can't open the safe yourself" covers illness as well as death.
+
+This rule is easy to overdo. Color the sentence from what the condition states, and don't assume anything about the reader that the condition leaves out.
 
 ### 11. Vary the sentences
 
