@@ -6,7 +6,8 @@ Status, 3 December 2026:
 
 - Opening: revised to the voice guide.
 - Session 1: revised to the voice guide, with two edits from Michael.
-- Sessions 2 to 6: not written.
+- Session 2: first draft, not yet read by Michael.
+- Sessions 3 to 6: not written.
 - "If you've just been hacked": order agreed, wording not yet revised to the voice guide.
 
 The test for every session: at each point where an app asks the reader to decide something, the guide has already said what the thing is and what to enter. Other guides stop at "use a password manager" and assume the reader knows how.
@@ -16,8 +17,8 @@ Decision points to cover:
 - "Choose an account password" (session 1, step 2: covered)
 - "Save your Emergency Kit" (session 1, step 4: covered)
 - "Save this password?" from Apple and 1Password at once (session 1, step 5: covered)
-- "Private or Shared vault?" (session 1, step 3: one line so far, needs more)
-- "Set up two-factor: text message, app or passkey?" (session 3: not written)
+- "Private or Shared vault?" (session 1, step 3: covered)
+- "Set up two-factor: text message, app or passkey?" (session 2, step 5: covered for email; session 3 for banks)
 - "Add a recovery contact" on the iPhone (session 4: not written)
 
 To check on a real device before publishing:
@@ -82,7 +83,13 @@ Choose between an individual account and 1Password Families. What changes is who
 
 If you choose Families, name two organizers. An organizer cannot recover their own account.
 
-1Password Families shows two vaults, Private and Shared. Save everything in Private for now.
+A vault is a folder of logins inside 1Password. 1Password Families starts you with two. Logins in the Private vault appear only to you. Logins in the Shared vault appear to every person in your family account.
+
+Save everything in Private during these sessions. When you save a login, 1Password shows which vault the login will go to. Leave that set to Private until session 5.
+
+Later you can move a login to Shared. What decides it is whether another person in the household signs in to that account. The electric company and the streaming service are common examples. Your email and your bank logins belong in Private unless the account is in both your names.
+
+An organizer can restore your access to 1Password. An organizer cannot read the logins in your Private vault.
 
 ### 4. Print the Emergency Kit
 
@@ -123,6 +130,64 @@ Pick an account where a mistake costs nothing, such as a newspaper or a store. C
 While you do this you will notice accounts you had forgotten. Write each one on the sheet and keep going. Session 6 covers them.
 
 **A good place to stop.** You have a 1Password account with one working login, and a printed Emergency Kit stored in two places. Nothing has been deleted from your old passwords.
+
+---
+
+## Session 2: Email and your phone number
+
+About forty-five minutes. Have your phone and your computer, with 1Password working on both. You will need to sign in to your email on the web and to your phone carrier's app.
+
+Your email and your phone number are how every other account checks that you are you. When you forget a password, the site sends a reset link to your email or a code to your phone. A person who can read your email or receive your texts can reset the passwords on your other accounts. That is why these two come before the bank.
+
+### 1. Change your email password
+
+Sign in to your email on the web and change the password. Let 1Password make up the new password and save it. Your phone and your computer will then ask you to sign in to mail again. Use 1Password to fill in the new password on each device.
+
+If you have more than one email address, start with the address your bank and your other accounts send mail to.
+
+### 2. Sign out every other device
+
+Your email provider shows a list of the phones and computers signed in to your account. Find the list in your account's security settings. Sign out any device you don't recognize. If you can't tell which device is which, sign out all of them and sign back in on your own.
+
+You should see only your own devices in the list afterward.
+
+### 3. Check where a reset would go
+
+Your email account has its own recovery address and recovery phone number. If you forget your email password, the provider sends the reset there. Many people set these years ago and forgot them.
+
+Remove any address or number you can't reach today, such as an old work address or a landline you gave up. For the recovery address, choose a second address of your own or the address of a family member. What changes is who else could reset your email password: the family member could.
+
+### 4. Look for forwarding rules you didn't create
+
+A forwarding rule sends a copy of your incoming mail to another address. A thief who signs in to your email often adds one, so that copies of your mail keep arriving after you change the password.
+
+Open your email settings on the web and look at forwarding and at filters (some providers call them rules). Delete any that you didn't create. Check the list of addresses you can send mail from, and remove any address you don't recognize. Then look in the mail app on your computer, which can have rules of its own.
+
+### 5. Turn on two-factor for your email
+
+Two-factor means the site asks for a second proof after your password. Your email provider will offer a few kinds. Choose a passkey if it's offered, or an authenticator app if it isn't. A passkey is saved in 1Password and needs no code. An authenticator app shows a six-digit code that changes every thirty seconds, and 1Password can do that job.
+
+A code sent by text message is the weakest kind, because the code goes to whoever has your phone number. It is still better than a password alone. If text message is the only kind offered, step 6 matters more.
+
+Your provider will show a set of backup codes. Print them and keep them with your Emergency Kit.
+
+### 6. Lock your phone number
+
+A thief can call your carrier pretending to be you and ask the carrier to move your number to a different phone. After that, your calls and texts go to the thief's phone, including the codes your bank sends.
+
+Each carrier has a setting that blocks that move. As of December 2026:
+
+- AT&T: Wireless Account Lock. It can only be turned on in the AT&T app, on a phone that is on your account.
+- Verizon: SIM Protection and Number Lock, both in the My Verizon app.
+- T-Mobile: SIM protection and port-out protection, in the T-Life app.
+
+Turn the setting on for every line on the account. You should see the lock shown as on in the app.
+
+The lock stays on when you buy a new phone or change carriers, so you will need to turn it off yourself first.
+
+Set an account PIN in the carrier app if you don't have one, and save the PIN in 1Password with the carrier login.
+
+**A good place to stop.** Your email has a new password and two-factor, and your phone number is locked. Write down anything that raised a question.
 
 ---
 
