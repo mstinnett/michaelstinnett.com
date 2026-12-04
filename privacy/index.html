@@ -139,8 +139,14 @@
             <h2>Other services the pages load from</h2>
             <ul>
                 <li>
-                    The site is hosted on GitHub Pages. GitHub keeps server logs,
-                    which include your IP address.
+                    Every visit passes through Cloudflare, which sits in front of
+                    the site to deliver it. Cloudflare sees your IP address and
+                    the page you ask for. It also adds a small script that hides
+                    email addresses on the page from spam bots.
+                </li>
+                <li>
+                    Behind Cloudflare, the site is hosted on GitHub Pages. GitHub
+                    keeps server logs of the requests Cloudflare passes on.
                 </li>
                 <li>
                     The home page, the Security Review page, this page and The
