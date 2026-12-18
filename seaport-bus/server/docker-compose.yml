@@ -1,0 +1,11 @@
+services:
+  seaport-bus:
+    build: .
+    container_name: seaport-bus
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8788:8788"        # bind to localhost; tailscale serve fronts it with HTTPS
+    volumes:
+      - ./data:/data                 # history.json lives here: back this up
+      - ./keys:/keys:ro              # the Apple push key (AuthKey_XXXXXXXXXX.p8)
+    env_file: .env                   # copy .env.example to .env and fill it in. Never commit .env.

@@ -1,0 +1,64 @@
+# XcodeGen spec:  brew install xcodegen && xcodegen   (writes SeaportBus.xcodeproj, which git ignores)
+name: SeaportBus
+options:
+  bundleIdPrefix: com.michaelstinnett
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.10"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: ""            # pick your team in Xcode (Signing & Capabilities), or put its ID here
+    CODE_SIGN_STYLE: Automatic
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  SeaportBus:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.michaelstinnett.seaportbus
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Seaport Bus
+        UILaunchScreen: {}
+        NSSupportsLiveActivities: true
+        NSSupportsLiveActivitiesFrequentUpdates: true
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+    entitlements:
+      path: App/SeaportBus.entitlements
+      properties:
+        aps-environment: development
+        com.apple.security.application-groups:
+          - group.com.michaelstinnett.seaportbus
+    dependencies:
+      - target: SeaportBusWidgets
+  SeaportBusWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widgets
+      - Shared
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.michaelstinnett.seaportbus.widgets
+    info:
+      path: Widgets/Info.plist
+      properties:
+        CFBundleDisplayName: Seaport Bus
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Widgets/SeaportBusWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.com.michaelstinnett.seaportbus
